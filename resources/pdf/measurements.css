@@ -1,0 +1,106 @@
+/* خط ولغة */
+*{font-family:"tajawal","dejavusans",sans-serif}
+html,body{background:#fff;font-size:12px;margin:0;padding:0}
+
+/* حاويات عامة */
+.page{width:100%}
+.box{background:#fff;border:1px solid #e5e7eb;border-radius:10px;}
+.hr{height:1px;background:#e5e7eb;}
+
+/* رأس */
+.klogo{font-weight: bold;font-size:32px;color:#c9a858;letter-spacing:.5px}
+.tag{background:#111827;color:#fff;border-radius:6px;padding:3px 8px;font-weight:700;font-size:12px;display:inline-block}
+
+/* شرائح */
+.chip{background:#f8f9fa;border:1px solid #e5e7eb;border-radius:8px;font-weight:500;text-align:center}
+
+/* جداول عامة */
+ .tbl{width:100%;border-collapse:separate;}
+.tbl td,.tbl th{vertical-align:top; text-align: right;} 
+.nogap{border-spacing:0}
+/* 
+/* شبكة المقاسات بفاصل 1px ثابت */
+.grid1{
+  width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;
+}
+
+
+/* صندوق القياس: الاسم فوق والرقم تحته (ببساطة عناصر بلوك) */
+.measure{
+  background:#fff;border:0;border-radius:8px;text-align:center;
+}
+.measure .lbl{display:block;font-weight:700;font-size:12px;line-height:1.2;  padding: 2px; }
+.measure .mval{display:block;font-weight:800;font-size:14px;line-height:1.2;  padding: 2px;}
+
+/* سفلي */
+.footerbox{background:#fafafa;border:1px solid #e5e7eb;border-radius:8px;font-weight:700}
+.brand{background:#05205a;color:#fff;border-radius:8px;padding:4px 6px;font-weight:800;text-align:center}
+
+/* صور */
+img{display:block}
+.barcode img{display:block;margin:0 auto;max-width:100%}
+
+/* طباعة */
+@page{margin:16mm}
+
+/* شبكة المقاسات: فرق بصري واضح بين العنوان والقيمة */
+.grid1{
+  width:100%;
+  table-layout:fixed;
+  border-collapse:collapse;
+}
+.grid1 td{
+  border:0.25pt solid #111827;
+  padding:3pt 4pt;
+  vertical-align:top;
+  text-align:center;
+}
+
+/* صندوق الخلية */
+.measure{padding:0}
+
+/* العنوان (الكلمة فوق) */
+.measure .lbl{
+  display:block;
+  font-weight:700;
+  font-size:10pt;
+  line-height:1.25;
+  color:#ffffff;
+  background:#6b7280;           /* رمادي غامق */
+  padding:3pt 0;
+  border-bottom:0.25pt solid #e5e7eb;
+}
+
+/* القيمة (الرقم تحت) */
+.measure .mval{
+  display:block;
+  font-weight:800;
+  font-size:12pt;               /* أكبر من العنوان */
+  line-height:1.25;
+  color:#111827;                /* حبر داكن */
+  background:#fff7dc;           /* تمييز فاتح */
+  padding:4pt 0 3pt;
+  white-space:nowrap;           /* لا يلف الرقم */
+}
+/* شبكة صور بثلاثة صفوف مع حدود واضحة */
+.photogrid{
+  width:100%;
+  table-layout:fixed;
+  border-collapse:collapse;
+}
+.photogrid td{
+  width:20%;
+  
+  text-align:center;
+  vertical-align:middle;
+  page-break-inside:avoid;
+}
+
+/* ارتفاع صف الصور لضبط الصندوق */
+/* .photogrid .rowimg td{ height:110px; } */
+
+/* خيار 1: قياس ثابت (قد يمدّ الصورة) */
+.photogrid img{ width:50px; height:50px; display:block; margin:0 auto; }
+
+/* خيار 2: بدون تمديد — أزل السطر السابق واستبدله بهذا */
+ /* .photogrid img{ max-width:50px; max-height:50px; width:auto;  display:block; margin:0 auto; } */

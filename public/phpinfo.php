@@ -1,0 +1,1 @@
+<?php echo PHP_VERSION,' ',PHP_SAPI,' ',php_ini_loaded_file();

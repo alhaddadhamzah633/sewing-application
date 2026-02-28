@@ -1,0 +1,19 @@
+*{font-family:"tajawal","dejavusans",sans-serif}
+body{background:#fff;font-size:12px}
+.page{width:100%}
+.box{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:12px}
+.hr{height:1px;background:#e5e7eb;margin:12px 0}
+
+.klogo{font-weight:800;font-size:32px;color:#c9a858;letter-spacing:.5px}
+.tag{background:#111827;color:#fff;border-radius:6px;padding:3px 8px;font-weight:700;font-size:12px;display:inline-block}
+.chip{background:#f8f9fa;border:1px solid #e5e7eb;border-radius:8px;padding:6px 10px;font-weight:700;text-align:center}
+.measure{border:1px solid #e5e7eb;border-radius:8px;padding:6px 10px;font-weight:600;text-align:center}
+.footerbox{background:#fafafa;border:1px solid #e5e7eb;border-radius:8px;padding:6px 8px;font-weight:700}
+.brand{background:#05205a;color:#fff;border-radius:8px;padding:4px 6px;font-weight:800;text-align:center}
+
+.tbl{width:100%;border-collapse:separate;border-spacing:8px}
+.tbl td,.tbl th{vertical-align:top}
+.nogap{border-spacing:0}
+
+.bar{height:56px;border:1px solid #e5e7eb;border-radius:6px}
+@page{margin:16mm}

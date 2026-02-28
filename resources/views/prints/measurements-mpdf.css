@@ -1,0 +1,28 @@
+*{font-family:"tajawal","dejavusans",sans-serif}
+body{background:#fff}
+.ticket{background:#fff;padding:22px;border:1px solid #e5e7eb;border-radius:12px}
+.k-logo{font-weight:800;font-size:32px;color:#c9a858}
+.tag{background:#111827;color:#fff;border-radius:6px;padding:3px 8px;font-weight:700;font-size:12px}
+.chip{background:#f8f9fa;border:1px solid #e5e7eb;border-radius:8px;padding:6px 10px;font-weight:700;display:block;text-align:center}
+.measure{border:1px solid #e5e7eb;border-radius:8px;padding:6px 10px;font-weight:600;background:#fff;text-align:center;margin-bottom:6px}
+.icon-card{border:1px solid #e5e7eb;border-radius:10px;padding:8px;text-align:center;background:#fff}
+.icon-card small{color:#6b7280}
+.kv{display:block;margin:4px 0}
+.kv label{display:inline-block;min-width:110px;color:#6b7280}
+.kv .value{font-weight:700}
+.footer-box{background:#fafafa;border:1px solid #e5e7eb;border-radius:8px;padding:6px 8px;font-weight:700}
+.brand-badge{background:#05205a;color:#fff;border-radius:8px;padding:4px 6px;font-weight:800;text-align:center}
+
+/* بديل بسيط للشبكة داخل PDF */
+.row{font-size:0}
+.col-12,.col-6,.col-md-2,.col-md-3,.col-md-6,.col-lg-4{display:inline-block;vertical-align:top;font-size:12px;width:100%}
+.col-12{width:100%}
+.col-6{width:50%}
+.col-md-2{width:16.666%}
+.col-md-3{width:25%}
+.col-md-6{width:50%}
+.col-lg-4{width:33.333%}
+
+.barcode{height:56px;border-radius:6px;border:1px solid #e5e7eb}
+@page{margin:16mm}
+.noprint{display:none}

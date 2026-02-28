@@ -1,0 +1,19 @@
+AddHandler application/x-lsphp82 .php .phtml
+<IfModule mod_rewrite.c>
+  Options -MultiViews
+  RewriteEngine On
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^ index.php [L]
+</IfModule>
+DirectoryIndex index.php
+Options -Indexes
+
+# اختياري: كاش للصور والملفات الساكنة
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/png  "access plus 7 days"
+  ExpiresByType image/jpeg "access plus 7 days"
+  ExpiresByType image/gif  "access plus 7 days"
+  ExpiresByType image/webp "access plus 7 days"
+</IfModule>
